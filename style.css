@@ -1,0 +1,52 @@
+/* Style for the tip card made in content.js (id = wyp-tip) */
+
+#wyp-tip {
+  position: fixed;
+  bottom: 130px;                 /* sits above the prompt box */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2147483647;           /* above the site */
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 440px;
+  max-width: 92vw;
+  padding: 16px 18px;
+  background: linear-gradient(135deg, #e8f6fb, #a9d8ee);
+  color: #0b3c5d;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(11, 60, 93, 0.28);
+  font-family: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif;
+  text-align: left;
+}
+
+#wyp-tip .wyp-drop { width: 56px; height: 72px; flex: none; }
+#wyp-tip .wyp-body { position: relative; flex: 1; min-width: 0; padding-right: 20px; }
+
+#wyp-tip h3 { margin: 0 0 4px; font-size: 17px; font-weight: 800; line-height: 1.25; color: #0b3c5d; }
+#wyp-tip p  { margin: 0 0 12px; font-size: 14px; line-height: 1.4; color: #0b3c5d; }
+
+#wyp-tip .wyp-close {
+  position: absolute; top: -4px; right: -6px;
+  width: 24px; height: 24px; padding: 0;
+  background: none; border: none; color: #0b3c5d;
+  font-size: 20px; line-height: 1; cursor: pointer;
+}
+
+#wyp-tip .wyp-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+
+#wyp-tip .wyp-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+#wyp-tip .wyp-main  { background: #0b3c5d; color: #ffffff; }
+#wyp-tip .wyp-main:hover  { background: #08324e; }
+#wyp-tip .wyp-light { background: #ffffff; color: #0b3c5d; border-color: #bfe3f0; }
+#wyp-tip .wyp-light:hover { background: #f3fbff; }
+
+#wyp-tip button:focus-visible { outline: 2px solid #0b3c5d; outline-offset: 2px; }
