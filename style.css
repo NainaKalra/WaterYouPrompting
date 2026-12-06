@@ -8,45 +8,52 @@
   z-index: 2147483647;           /* above the site */
 
   display: flex;
-  align-items: center;
-  gap: 14px;
-  width: 440px;
+  flex-direction: column;
+  gap: 12px;
+  width: 460px;
   max-width: 92vw;
-  padding: 16px 18px;
-  background: linear-gradient(135deg, #e8f6fb, #a9d8ee);
-  color: #0b3c5d;
-  border-radius: 16px;
-  box-shadow: 0 8px 28px rgba(11, 60, 93, 0.28);
-  font-family: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif;
+  max-height: calc(100vh - 170px);
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 18px 20px 18px;
+  background: linear-gradient(180deg, #a9cdee 0%, #d6e9fa 55%, #eaf4fd 100%);
+  color: #1b3a6b;
+  border-radius: 20px;
+  box-shadow: 0 10px 32px rgba(27, 58, 107, 0.32);
+  font-family: "Quicksand", ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif;
   text-align: left;
 }
 
-#wyp-tip .wyp-drop { width: 56px; height: 72px; flex: none; }
-#wyp-tip .wyp-body { position: relative; flex: 1; min-width: 0; padding-right: 20px; }
+#wyp-tip .wyp-head { display: flex; align-items: center; gap: 14px; padding-right: 22px; }
+#wyp-tip .wyp-drop { width: 62px; height: 78px; flex: none; }
+#wyp-tip .wyp-body { flex: 1; min-width: 0; }
 
-#wyp-tip h3 { margin: 0 0 4px; font-size: 17px; font-weight: 800; line-height: 1.25; color: #0b3c5d; }
-#wyp-tip p  { margin: 0 0 12px; font-size: 14px; line-height: 1.4; color: #0b3c5d; }
+#wyp-tip h3 { margin: 0 0 4px; font-size: 18px; font-weight: 800; line-height: 1.25; color: #1b3a6b; }
+#wyp-tip p  { margin: 0; font-size: 14px; font-weight: 500; line-height: 1.4; color: #1b3a6b; }
 
 #wyp-tip .wyp-close {
-  position: absolute; top: -4px; right: -6px;
-  width: 24px; height: 24px; padding: 0;
-  background: none; border: none; color: #0b3c5d;
-  font-size: 20px; line-height: 1; cursor: pointer;
+  position: absolute; top: 10px; right: 12px;
+  width: 26px; height: 26px; padding: 0;
+  background: none; border: none; color: #1b3a6b;
+  font-size: 22px; line-height: 1; cursor: pointer;
 }
 
+/* ---- buttons ---- */
 #wyp-tip .wyp-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
 
 #wyp-tip .wyp-btn {
-  padding: 8px 14px;
+  padding: 9px 16px;
   border-radius: 999px;
+  font-family: inherit;
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
   border: 1px solid transparent;
 }
-#wyp-tip .wyp-main  { background: #0b3c5d; color: #ffffff; }
-#wyp-tip .wyp-main:hover  { background: #08324e; }
-#wyp-tip .wyp-light { background: #ffffff; color: #0b3c5d; border-color: #bfe3f0; }
-#wyp-tip .wyp-light:hover { background: #f3fbff; }
+#wyp-tip .wyp-main  { background: #1b3a6b; color: #ffffff; }
+#wyp-tip .wyp-main:hover  { background: #142c52; }
+#wyp-tip .wyp-light { background: #ffffff; color: #1b3a6b; border-color: #bcd6ee; }
+#wyp-tip .wyp-light:hover { background: #f3f9ff; }
 
-#wyp-tip button:focus-visible { outline: 2px solid #0b3c5d; outline-offset: 2px; }
+#wyp-tip button:focus-visible,
+#wyp-tip a:focus-visible { outline: 2px solid #1b3a6b; outline-offset: 2px; }

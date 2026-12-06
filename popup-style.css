@@ -1,41 +1,76 @@
+* { box-sizing: border-box; }
+
 body {
-  width: 260px;
+  width: 340px;
   margin: 0;
-  padding: 16px;
-  background: #e8f6fb;
-  color: #0b3c5d;
-  font-family: system-ui, "Segoe UI", sans-serif;
+  padding: 0 0 16px;
+  background: #e4f4f6;
+  color: #17405a;
+  font-family: "Nunito", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
 }
 
-h3 {
-  margin: 0 0 12px;
-  font-size: 16px;
-  font-weight: 800;
+/* ---- header: teal bar with rounded bottom ---- */
+header {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 16px 16px 18px;
+  background: linear-gradient(135deg, #1f7a9c 0%, #2a9bb5 100%);
+  border-radius: 0 0 26px 26px;
+  box-shadow: 0 4px 14px rgba(23, 64, 90, 0.2);
 }
+header .logo { width: 16px; height: 21px; flex: none; }
+header h1 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: 0.2px; color: #ffffff; }
 
+main { display: flex; flex-direction: column; gap: 12px; padding: 16px 16px 0; }
+main[hidden] { display: none; }
+
+p { margin: 0; }
+
+/* white rounded cards */
 .card {
-  padding: 12px 14px;
-  background: #ffffff;
-  border: 1px solid #bfe3f0;
-  border-radius: 12px;
+  background: #ffffff; border-radius: 18px;
+  box-shadow: 0 2px 10px rgba(23, 64, 90, 0.1);
 }
 
-p {
-  margin: 0 0 8px;
-  font-size: 14px;
-  line-height: 1.4;
-}
+/* ---- droplet + big number ---- */
+.hero { display: flex; align-items: center; gap: 14px; padding: 14px 16px; }
+#drop-slot, #drop-slot-empty { flex: none; width: 62px; }
+#drop-slot svg, #drop-slot-empty svg { width: 62px; height: 78px; display: block; }
+.hero-text { flex: 1; }
+.small { font-size: 14px; font-weight: 500; line-height: 1.35; color: #4a6f85; }
+.big { margin: 2px 0; font-size: 25px; font-weight: 800; line-height: 1.15; color: #17405a; }
+.small-big { font-size: 19px; }
+.status { margin-top: 6px; font-size: 13px; font-weight: 800; display: inline-block; padding: 3px 10px; border-radius: 999px; }
+.status.good { color: #1f6b3a; background: #d8f2df; }
+.status.mid  { color: #8a5f0c; background: #fbebc4; }
+.status.bad  { color: #a3322b; background: #fbd9d6; }
 
-.card p:last-child {
-  margin-bottom: 0;
-}
+/* ---- three number cards ---- */
+.numbers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.numbers .card { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 6px; }
+.numbers strong { font-size: 28px; font-weight: 800; line-height: 1.1; color: #1f7a9c; }
+.numbers span { font-size: 12px; font-weight: 700; color: #4a6f85; text-transform: uppercase; letter-spacing: 0.4px; }
 
-strong {
-  color: #19a7ce;
+/* ---- usage meter ---- */
+.usage { padding: 14px 16px; }
+.usage-top { display: flex; align-items: center; justify-content: space-between; }
+.usage h2 { margin: 0; font-size: 16px; font-weight: 800; color: #17405a; }
+.meter {
+  position: relative; height: 12px; margin: 14px 0 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7fcf9b 0%, #f4dd6e 45%, #f4a85c 75%, #e8574e 100%);
 }
+.marker {
+  position: absolute; top: 50%; left: 50%;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: #ffffff; border: 4px solid #17405a;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 1px 4px rgba(23, 64, 90, 0.4);
+}
+.meter-labels { display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; color: #4a6f85; }
+.caption { margin-top: 8px; font-size: 13px; font-weight: 500; color: #4a6f85; }
 
 .source {
-  margin-top: 10px;
-  font-size: 11px;
-  opacity: 0.7;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.65); border: 1px dashed #9ccbd6; border-radius: 14px;
+  text-align: center; font-size: 12px; font-weight: 500; line-height: 1.4; color: #4a6f85;
 }

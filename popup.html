@@ -4,21 +4,57 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>WaterYouPrompting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap">
   <link rel="stylesheet" href="popup-style.css">
 </head>
 <body>
-  <h3>Your Prompt Stats</h3>
+  <header>
+    <svg class="logo" viewBox="0 0 20 26" aria-hidden="true"><path d="M10 1 C10 1 2 10 2 16 a8 8 0 0 0 16 0 C18 10 10 1 10 1 Z" fill="#ffffff"/></svg>
+    <h1>WaterYouPrompting</h1>
+  </header>
 
-  <div id="stats-container" class="card" hidden>
-    <p>Prompts searched instead: <strong id="count-display">0</strong></p>
-    <p>Water saved: <strong id="water-display">0 ml</strong></p>
+  <main id="stats-container" hidden>
+    <section class="card hero">
+      <div id="drop-slot"></div>
+      <div class="hero-text">
+        <p class="small">Water saved so far</p>
+        <p class="big" id="water-display">0 ml</p>
+        <p class="status" id="status-label"></p>
+      </div>
+    </section>
+
+    <section class="numbers">
+      <div class="card"><strong id="redirect-count">0</strong><span>redirects</span></div>
+      <div class="card"><strong id="allowed-count">0</strong><span>allowed</span></div>
+      <div class="card"><strong id="total-count">0</strong><span>total</span></div>
+    </section>
+
+    <section class="card usage">
+      <div class="usage-top">
+        <h2>AI usage</h2>
+        <span class="help" id="help-icon" tabindex="0" role="note"
+              title="Estimated water per prompt: 0.26 ml (Google, 2025) to 25 ml (Li et al., 2023). These are estimates from published research, not exact measurements."></span>
+      </div>
+      <div class="meter" aria-hidden="true">
+        <div class="marker" id="meter-marker"></div>
+      </div>
+      <div class="meter-labels"><span>Low</span><span>High</span></div>
+      <p class="caption" id="caption-text">The droplet gets happier when you search instead.</p>
+    </section>
 
     <p class="source">Estimated per prompt: 0.26 ml (Google, 2025) to 25 ml (Li et al., 2023).</p>
-  </div>
+  </main>
 
-  <div id="empty-message" class="card" hidden>
-    <p>No searches yet. When a tip pops up on ChatGPT, Claude or Gemini, choose "Check on Dogpile" to start saving water.</p>
-  </div>
+  <main id="empty-message" hidden>
+    <section class="card hero">
+      <div id="drop-slot-empty"></div>
+      <div class="hero-text">
+        <p class="big small-big">No searches yet</p>
+        <p class="small">When a tip pops up on ChatGPT, Claude or Gemini, choose "Check on Dogpile" to start saving water.</p>
+      </div>
+    </section>
+  </main>
 
   <script src="popup.js"></script>
 </body>
