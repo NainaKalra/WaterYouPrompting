@@ -1,16 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Extension Title</title>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WaterYouPrompting</title>
+  <link rel="stylesheet" href="popup-style.css">
 </head>
 <body>
-    <h1>Hello!</h1>
-    <button id="myButton">Click me!</button>
-    <script src="popup.js"></script>
+  <h3>Your Prompt Stats</h3>
+
+  <div id="stats-container" class="card" hidden>
+    <p>Prompts searched instead: <strong id="count-display">0</strong></p>
+    <p>Water saved: <strong id="water-display">0 ml</strong></p>
+
+    <p class="source">Estimated per prompt: 0.26 ml (Google, 2025) to 25 ml (Li et al., 2023).</p>
+  </div>
+
+  <div id="empty-message" class="card" hidden>
+    <p>No searches yet. When a tip pops up on ChatGPT, Claude or Gemini, choose "Check on Dogpile" to start saving water.</p>
+  </div>
+
+  <script src="popup.js"></script>
 </body>
-
-
 </html>
