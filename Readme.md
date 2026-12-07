@@ -1,4 +1,4 @@
-# WaterYouPromptin 💧
+# WaterYouPrompting 
 
 A Chrome extension that helps you think before you prompt.
 
@@ -17,7 +17,7 @@ Generative AI uses real energy and resources every time it runs, including preci
 
 ## How it works
 
-1. **Detects** your prompt when you submit it on ChatGPT
+1. **Detects** your prompt when you submit it on ChatGPT, Gemeni or Claude
 2. **Classifies** it as either "easy to search" or "needs AI," using a mix of simple rules and a small trained model
 3. **Shows a gentle nudge** if the question looks easy to search, with the option to search instead or continue with AI anyway
 4. **Logs your choice locally** on your own device (not on any server) so you can see your own usage patterns over time
@@ -44,3 +44,9 @@ Work in progress — student project, currently in development.
 ## Disclaimer
 
 Any environmental impact numbers shown in this extension (like energy or water use) are estimates based on published research, shown as ranges with sources — not exact measurements. We take this seriously and don't want to make claims we can't back up.
+
+## References
+
+Elsworth, C., Huang, K., Patterson, D., Schneider, I., Sedivy, R., Goodman, S., Townsend, B., Ranganathan, P., Dean, J., Vahdat, A., Gomes, B., & Manyika, J. (2025). *Measuring the environmental impact of delivering AI at Google Scale.* https://doi.org/10.48550/arXiv.2508.15734. 
+
+Li, P., Yang, J., Islam, M. A., & Ren, S. (2025). *Making AI less "thirsty": Uncovering and addressing the secret water footprint of AI models* Communications of the ACM, 68(7), 54–61. https://doi.org/10.1145/3724499
