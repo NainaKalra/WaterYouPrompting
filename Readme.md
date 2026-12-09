@@ -67,6 +67,10 @@ If the user submits a question they have already asked, the extension flags the 
 The dashboard summarizes estimated water savings and the user's prompt activity. These figures are estimates, not exact measurements.
 <img width="435" height="609" alt="Screenshot 2026-12-08 at 7 24 58 PM" src="https://github.com/user-attachments/assets/e4e82971-bd7d-4731-a7be-57eef89dd5d7" />
 
+## DEMO Video
+
+https://github.com/user-attachments/assets/784249ea-53d7-4d8a-bfcc-6e97c5abc28f
+
 
 ## Disclaimer
 
